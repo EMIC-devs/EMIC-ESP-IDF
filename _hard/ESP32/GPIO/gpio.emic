@@ -1,0 +1,6 @@
+EMIC:ifndef _ESP32_GPIO_EMIC_
+EMIC:define(_ESP32_GPIO_EMIC_,true)
+
+EMIC:copy(inc/gpio.h > TARGET:/inc/gpio.h)
+
+EMIC:endif

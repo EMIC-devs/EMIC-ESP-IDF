@@ -1,0 +1,28 @@
+EMIC:setOutput(TARGET:generate.txt)
+
+    //-------------- Hardware Config ---------------------
+    EMIC:setInput(DEV:_pcb/pcb.emic,pcb=ESP32_DevKitC)
+
+    //------------------- Process EMIC-Generate files result ----------------
+    EMIC:setInput(SYS:usedFunction.emic)
+    EMIC:setInput(SYS:usedEvent.emic)
+
+    //------------------- APIs -----------------------
+
+    // LED (GPIO2 - onboard LED)
+    EMIC:setInput(DEV:_api/Indicators/LEDs/led.emic,name=led1,pin=Led1)
+
+    //-------------------- main  -----------------------
+    EMIC:setInput(DEV:_main/baremetal/main.emic)
+
+    //------------------- Copy EMIC-Generate files result ----------------
+    EMIC:copy(SYS:inc/userFncFile.h > TARGET:inc/userFncFile.h)
+    EMIC:copy(SYS:userFncFile.c > TARGET:userFncFile.c)
+
+    //------------------- Set userFncFile.c as compiler module ----------------
+    EMIC:define(c_modules.userFncFile,userFncFile)
+
+    //------------------- Add all compiler modules to the project ----------------
+    EMIC:copy(DEV:_templates/projects/esp-idf > TARGET:)
+
+EMIC:restoreOutput

@@ -1,0 +1,30 @@
+{
+  "name": "EMIC-ESP-IDF",
+  "description": "Repositorio EMIC adaptado para microcontroladores ESP32 de Espressif compilado con ESP-IDF. Incluye módulos, drivers, APIs y HAL para aplicaciones IoT, WiFi, Bluetooth, automatización y sistemas embebidos.",
+  "type": "SDK",
+  "tags": [
+    "esp32",
+    "esp-idf",
+    "espressif",
+    "iot",
+    "wifi",
+    "bluetooth",
+    "ble",
+    "freertos",
+    "automatizacion",
+    "sensores",
+    "actuadores",
+    "gpio",
+    "comunicacion",
+    "embedded",
+    "industrial",
+    "home-automation",
+    "wearables",
+    "wireless"
+  ],
+  "created": "2026-02-02T00:00:00.0000000Z",
+  "author": "Mariano Hunkeler",
+  "email": "mariano.hunkeler@rfindustrial.com",
+  "company": "RF Industrial",
+  "license": "Proprietary"
+}

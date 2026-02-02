@@ -1,0 +1,14 @@
+{
+  "name": "ESP32_DevKit",
+  "version": "1.0.0",
+  "author": "EMIC Electronics",
+  "category": "Development_Board",
+  "mcu": "ESP32-WROOM-32",
+  "compiler": "esp-idf",
+  "dependencies": [
+    "_api/Indicators/LEDs/led"
+  ],
+  "compatiblePCBs": [
+    "ESP32_DevKitC"
+  ]
+}

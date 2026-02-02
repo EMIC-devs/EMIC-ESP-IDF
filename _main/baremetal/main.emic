@@ -1,0 +1,20 @@
+EMIC:tag(driverName = SYSTEM)
+
+/**
+* @fn extern void onReset();
+* @alias onReset
+* @brief When the module and all its functions are ready.
+* @return Nothing
+*/
+
+/**
+* @fn extern void SystemConfig();
+* @alias SystemConfig
+* @brief before initializing the drivers, recommended for initializing system variables.
+* @return Nothing
+*/
+
+EMIC:setInput(DEV:_hal/System/system.emic)
+EMIC:copy(DEV:_main/baremetal/main.c > TARGET:main.c)
+
+EMIC:define(c_modules.main,main)

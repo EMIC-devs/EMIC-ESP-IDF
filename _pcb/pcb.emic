@@ -1,0 +1,1 @@
+EMIC:copy(inc/.{pcb}..h > TARGET:inc/.{pcb}..h)

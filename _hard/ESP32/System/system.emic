@@ -1,0 +1,10 @@
+EMIC:ifndef _ESP32_SYSTEM_EMIC_
+EMIC:define(_ESP32_SYSTEM_EMIC_,true)
+
+EMIC:copy(inc/system_init.h > TARGET:inc/system_init.h)
+EMIC:copy(src/system_init.c > TARGET:system_init.c)
+
+EMIC:define(c_modules.system_init,system_init)
+EMIC:define(includes_head.system_init,system_init)
+
+EMIC:endif

@@ -1,0 +1,10 @@
+{
+  "mcuFamily": "ESP32",
+  "clockFrequency": "240000000",
+  "wifi": {
+    "enabled": false
+  },
+  "bluetooth": {
+    "enabled": false
+  }
+}

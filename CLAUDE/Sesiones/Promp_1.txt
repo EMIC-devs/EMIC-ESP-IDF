@@ -1,0 +1,18 @@
+ esta carpeta sera un EMIC-SDK especialmente adaptado a la familia de micros ESP que se compilaran con ESP-IDF, quiero que me ayudes a crearlo, definedo un plan  paso a paso. estudia la informacion
+  contenida en @CLAUDE/Manual_Desarrollo_EMIC_V2/  y crea un plan en @CLAUDE\Plans/
+  Sugerencias:
+  1 - crear estructura de carpetas y subcarpetas vacias.
+  2 - crear (empezando con la capa inferior) , crear codigo basico para manejar GPIO en _hard.
+  3 - Crear una funcion para encender y apagar un led en _api
+  4 - Crar toda la extructura principal comun (_main).
+  5 - En la carpeta _pcb crea pcb.emic con el siguiente contenido: "EMIC:copy(inc/.{pcb}..h > TARGET:inc/.{pcb}..h)"
+  6 - dentro de la carpeta _templates crea el template del  entorno de desarrollo para IDF
+  7 - Crea la carpeta Development_Board dentro de _modules.
+  8 - Crea todos los archivos necesarios para definir un solo modulo de desarrollo ce la linea ESP32, usa el mas comun.
+  9 - Crea el archivo deploy.emic  generate.emic (que incluya la api del led y el resto de los comandos emic).
+  Nota importante, algunas de estad tareas no estan definidas con presicion en los manuales, usa el sdk mara microcontroladores PIC como referencia, ver en C:\Users\RFI1\Desktop\DROPBOX_NUEVO\Dropbox
+  (Personal)\EMIC\DevCommunity\mariano.hunkeler@rfindustrial.com\DEV\EMIC_IA_M ,
+  Valida que los archivos creados son correctos comparandolos con su equivalente en el sdk de pic.
+  En cada tarea del plan indica las referancias usadas (tanto del manual como del ejemplo del sdk de pic)
+  Detente y pregunta cuando no encuentres la informacion necesaria para realizar una accion de forma correcta.
+  
