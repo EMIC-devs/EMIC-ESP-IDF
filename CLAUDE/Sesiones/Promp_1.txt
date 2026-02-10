@@ -5,7 +5,7 @@
   2 - crear (empezando con la capa inferior) , crear codigo basico para manejar GPIO en _hard.
   3 - Crear una funcion para encender y apagar un led en _api
   4 - Crar toda la extructura principal comun (_main).
-  5 - En la carpeta _pcb crea pcb.emic con el siguiente contenido: "EMIC:copy(inc/.{pcb}..h > TARGET:inc/.{pcb}..h)"
+  5 - En la carpeta _pcb crea pcb.emic con el siguiente contenido: "EMIC:copy(inc/.{pcb}..h > TARGET:main/inc/.{pcb}..h)"
   6 - dentro de la carpeta _templates crea el template del  entorno de desarrollo para IDF
   7 - Crea la carpeta Development_Board dentro de _modules.
   8 - Crea todos los archivos necesarios para definir un solo modulo de desarrollo ce la linea ESP32, usa el mas comun.

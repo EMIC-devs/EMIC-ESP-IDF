@@ -1,0 +1,38 @@
+{
+  "type": "esp-idf",
+  "toolTip": "ESP32 DevKitC Development Board",
+  "description": "Development board based on ESP32-WROOM-32 module for IoT applications",
+  "Sizes": "5.5x2.7cm",
+  "ImageFile": "esp32_devkit.png",
+  "IconFile": "esp32_icon.png",
+  "Mounting": "Breadboard compatible",
+  "Table": [
+    {"Name": "VccMax", "Value": "5V (USB) / 3.3V (VCC)"},
+    {"Name": "VccMin", "Value": "3.0V"},
+    {"Name": "IccMax", "Value": "500mA"},
+    {"Name": "WiFi", "Value": "802.11 b/g/n"},
+    {"Name": "Bluetooth", "Value": "BLE 4.2"}
+  ],
+  "HardwareDescription": [
+    {"PinName": "GPIO2", "PinType": "LED", "PinDescription": "Onboard LED"},
+    {"PinName": "EN", "PinType": "Reset", "PinDescription": "Reset button"},
+    {"PinName": "BOOT", "PinType": "Button", "PinDescription": "Boot/GPIO0 button"},
+    {"PinName": "USB", "PinType": "USB", "PinDescription": "Micro USB for power and programming"}
+  ],
+  "features": [
+    "ESP32-WROOM-32 module",
+    "Dual-core Xtensa LX6 @ 240MHz",
+    "520KB SRAM, 4MB Flash",
+    "WiFi 802.11 b/g/n",
+    "Bluetooth 4.2 BLE",
+    "34 GPIO pins",
+    "USB-UART bridge CP2102"
+  ],
+  "applications": [
+    "IoT prototyping",
+    "WiFi/BLE projects",
+    "Home automation",
+    "Wearable electronics"
+  ],
+  "keyWord": ["esp32", "wifi", "bluetooth", "iot", "devkit"]
+}

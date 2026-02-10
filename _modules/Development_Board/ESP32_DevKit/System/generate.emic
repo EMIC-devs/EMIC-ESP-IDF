@@ -1,4 +1,4 @@
-EMIC:setOutput(TARGET:generate.txt)
+EMIC:setOutput(TARGET:main/generate.txt)
 
     //-------------- Hardware Config ---------------------
     EMIC:setInput(DEV:_pcb/pcb.emic,pcb=ESP32_DevKitC)
@@ -16,8 +16,8 @@ EMIC:setOutput(TARGET:generate.txt)
     EMIC:setInput(DEV:_main/baremetal/main.emic)
 
     //------------------- Copy EMIC-Generate files result ----------------
-    EMIC:copy(SYS:inc/userFncFile.h > TARGET:inc/userFncFile.h)
-    EMIC:copy(SYS:userFncFile.c > TARGET:userFncFile.c)
+    EMIC:copy(SYS:inc/userFncFile.h > TARGET:main/inc/userFncFile.h)
+    EMIC:copy(SYS:userFncFile.c > TARGET:main/userFncFile.c)
 
     //------------------- Set userFncFile.c as compiler module ----------------
     EMIC:define(c_modules.userFncFile,userFncFile)

@@ -15,6 +15,6 @@ EMIC:tag(driverName = SYSTEM)
 */
 
 EMIC:setInput(DEV:_hal/System/system.emic)
-EMIC:copy(DEV:_main/baremetal/main.c > TARGET:main.c)
+EMIC:copy(DEV:_main/baremetal/main.c > TARGET:main/main.c)
 
 EMIC:define(c_modules.main,main)

@@ -3,7 +3,7 @@
 // ========================================
 // 1. system.h - Frecuencia del clock
 // ========================================
-EMIC:setOutput(TARGET:inc/system.h)
+EMIC:setOutput(TARGET:main/inc/system.h)
 #ifndef SYSTEM_H
 #define SYSTEM_H
 
@@ -19,7 +19,7 @@ EMIC:restoreOutput
 // ========================================
 // 2. pins.h - Mapeo de pines
 // ========================================
-EMIC:setOutput(TARGET:inc/pins.h)
+EMIC:setOutput(TARGET:main/inc/pins.h)
 #ifndef PINS_H
 #define PINS_H
 
