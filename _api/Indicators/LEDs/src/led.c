@@ -1,6 +1,7 @@
 #include "inc/led_.{name}..h"
 #include "inc/gpio.h"
 #include "inc/pins.h"
+#include "inc/systemTimer.h"
 
 static uint16_t blkLed_timerOn = 0;
 static uint16_t blkLed_period = 0;
@@ -26,7 +27,7 @@ void LEDs_.{name}._blink(uint16_t timeOn, uint16_t period, uint16_t times)
     blkLed_timerOn = timeOn;
     blkLed_period = period;
     blkLed_times = times;
-    blkLed_tStamp = esp_timer_get_time() / 1000; // ms
+    blkLed_tStamp = getSystemMilis();
     HAL_GPIO_PinSet(.{pin}., GPIO_HIGH);
 }
 
@@ -34,7 +35,7 @@ void LEDs_.{name}._poll(void)
 {
     if (blkLed_times > 0)
     {
-        uint32_t currentTime = esp_timer_get_time() / 1000;
+        uint32_t currentTime = getSystemMilis();
 
         if ((currentTime - blkLed_tStamp) >= blkLed_period)
         {

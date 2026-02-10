@@ -1,0 +1,12 @@
+EMIC:ifndef _SYSTEM_TIMER_EMIC_
+EMIC:define(_SYSTEM_TIMER_EMIC_,true)
+
+EMIC:setInput(DEV:_hal/Timer/timer.emic)
+
+EMIC:copy(inc/systemTimer.h > TARGET:main/inc/systemTimer.h)
+EMIC:copy(src/systemTimer.c > TARGET:main/systemTimer.c)
+
+EMIC:define(main_includes.systemTimer,systemTimer)
+EMIC:define(c_modules.systemTimer,systemTimer)
+
+EMIC:endif

@@ -8,6 +8,7 @@ EMIC:tag(driverName = LEDs)
 * @return Nothing
 */
 
+
 /**
 * @fn void LEDs_.{name}._blink(uint16_t timeOn, uint16_t period, uint16_t times);
 * @alias .{name}..blink
@@ -18,10 +19,12 @@ EMIC:tag(driverName = LEDs)
 * @return Nothing
 */
 
+
+EMIC:setInput(DEV:_drivers/SystemTimer/systemTimer.emic)
 EMIC:setInput(DEV:_hal/GPIO/gpio.emic)
 
-EMIC:copy(inc/led.h > TARGET:inc/led_.{name}..h,name=.{name}.,pin=.{pin}.)
-EMIC:copy(src/led.c > TARGET:led_.{name}..c,name=.{name}.,pin=.{pin}.)
+EMIC:copy(inc/led.h > TARGET:main/inc/led_.{name}..h,name=.{name}.,pin=.{pin}.)
+EMIC:copy(src/led.c > TARGET:main/led_.{name}..c,name=.{name}.,pin=.{pin}.)
 
 EMIC:define(main_includes.led_.{name}.,led_.{name}.)
 EMIC:define(c_modules.led_.{name}.,led_.{name}.)

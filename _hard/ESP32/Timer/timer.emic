@@ -1,0 +1,6 @@
+EMIC:ifndef _ESP32_TIMER_EMIC_
+EMIC:define(_ESP32_TIMER_EMIC_,true)
+
+EMIC:copy(inc/timer.h > TARGET:main/inc/timer.h)
+
+EMIC:endif
