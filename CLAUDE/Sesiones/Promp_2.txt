@@ -1,0 +1,12 @@
+CONTEXTO: @CLAUDE/Sesiones/Promp_1.txt @CLAUDE/Plans/PLAN_EMIC_ESP_IDF_SDK.md
+  corrijamos un error de compilacion producido por la falta de una fumcion llamada getSystemMilis()
+  La idea es crearla basada en el SDK desarrollamdo para PIC de microchip ubicado en C:\Dropbox\EMIC\DevCommunity\mariano.hunkeler@rfindustrial.com\DEV\EMIC_IA_M
+  En lo posible hay que mantener la compatibilidad de las APIs con el SDK de microchip,
+  ver que en @_api/Indicators/LEDs/led.emic falta :
+  EMIC:setInput(DEV:_drivers/SystemTimer/systemTimer.emic)
+  tal como esta en la version led.emic de microchip,
+  crea un pan detallado en @CLAUDE/Plans\ , para crear los drivers y otros archivos faltantes para compatibilzar la funcion "void LEDs_.{name}._poll(void)"
+  en el SDK de esp,
+  usa #define para definir o sustituir funciones existente por nombres compatibles, usa @_hard/ESP32/System\ para inicializar el sistema.
+  recuerda usar @_hal\ para redefinir funciones.
+  Crea el plam primero , luego editaremos el codigo siuiendo el plan

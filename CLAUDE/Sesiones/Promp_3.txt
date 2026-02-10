@@ -1,0 +1,14 @@
+Usando la plataforma EMIC, acabo de crear un script que me permite probar los archivos recien creados:
+  <emic-program-event driver="SYSTEM" name="onReset" type="void" brief="When the module and all its functions are ready." alias="onReset" draggable="true" droppable=""><emic-code-block
+  class=""><emic-program-function driver="LEDs" name="LEDs_led1_blink" type="void" brief="blink the led1." alias="led1.blink" draggable="true" class="subroutine">
+              <emic-function-parameter name="timeOn" type="uint16_t" brief=" time that the LED lasts on in each cycle." class="" slot="item-0"><emic-literal-numerical value="1000" draggable="true"
+  type="number"></emic-literal-numerical></emic-function-parameter>
+              <emic-function-parameter name="period" type="uint16_t" brief=" length of time each cycle lasts." class="" slot="item-1"><emic-literal-numerical value="500" draggable="true"
+  type="number"></emic-literal-numerical></emic-function-parameter>
+              <emic-function-parameter name="times" type="uint16_t" brief=" number of cycles." class="" slot="item-2"><emic-literal-numerical value="1000" draggable="true"
+  type="number"></emic-literal-numerical></emic-function-parameter>
+          </emic-program-function></emic-code-block></emic-program-event>
+
+  al generar los archivos del proyecto para compilar se (usando la plataforma)
+  el sistema creo el siguiete directorio : C:\Dropbox\EMIC\TARGETS\mariano.hunkeler__rfindustrial.com\pepexx\ESP32_DevKit_1
+  Pero prueba compilarlo y analizar el resultado  (luego analizaremos posibles correcciones)

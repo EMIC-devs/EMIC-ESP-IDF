@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nAdd EMIC-ESP-IDF SDK structure and documentation\n\n- Add .emic/repository.json for SDK identification\n- Add complete SDK folder structure \\(_api, _hal, _hard, _main, _modules, _pcb, _templates\\)\n- Implement GPIO HAL for ESP32 with ESP-IDF driver/gpio.h\n- Add LED API with state and blink functions\n- Create ESP32_DevKit module with deploy.emic and generate.emic\n- Add ESP-IDF project template \\(CMake, sdkconfig.defaults\\)\n- Include Manual_Desarrollo_EMIC_V2 documentation\n- Add new chapter 05b documenting .emic/repository.json\n- Update manual sections to reference repository.json requirement\n- Create implementation plan in CLAUDE/Plans/\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git push)",
+      "Bash(git status:*)",
+      "Bash(git commit:*)",
+      "Bash(build.bat)",
+      "Bash(cmd.exe:*)",
+      "Bash(MSYSTEM= cmd.exe /c \"set MSYSTEM= && set IDF_PATH=C:\\\\Espressif\\\\frameworks\\\\esp-idf-v5.1 && set IDF_TOOLS_PATH=C:\\\\Espressif && set PATH=C:\\\\Espressif\\\\python_env\\\\idf5.1_py3.11_env\\\\Scripts;C:\\\\Espressif\\\\tools\\\\xtensa-esp32-elf\\\\esp-12.2.0_20230208\\\\xtensa-esp32-elf\\\\bin;C:\\\\Espressif\\\\tools\\\\cmake\\\\3.24.0\\\\bin;C:\\\\Espressif\\\\tools\\\\ninja\\\\1.10.2;C:\\\\Espressif\\\\tools\\\\idf-git\\\\2.39.2\\\\cmd;C:\\\\Windows\\\\system32;C:\\\\Windows && cd /d C:\\\\Dropbox\\\\EMIC\\\\TARGETS\\\\mariano.hunkeler__rfindustrial.com\\\\pepexx\\\\ESP32_DevKit_1 && python.exe C:\\\\Espressif\\\\frameworks\\\\esp-idf-v5.1\\\\tools\\\\idf.py build\")",
+      "Bash(env:*)",
+      "Bash(echo:*)"
+    ]
+  }
+}

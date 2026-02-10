@@ -1,0 +1,2 @@
+a: funciona!, ahora quisiera definir el hardware para  esp32-cam en @_pcb/inc\ ( ver @_pcb/inc/ESP32_DevKitC.h como referencia )
+b: ahora creame el modulo ESP32_CAM en _modules/
