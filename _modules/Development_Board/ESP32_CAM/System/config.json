@@ -1,0 +1,18 @@
+{
+  "mcuFamily": "ESP32",
+  "clockFrequency": "240000000",
+  "psram": {
+    "enabled": true,
+    "size": "4MB"
+  },
+  "camera": {
+    "enabled": false,
+    "model": "OV2640"
+  },
+  "wifi": {
+    "enabled": false
+  },
+  "bluetooth": {
+    "enabled": false
+  }
+}

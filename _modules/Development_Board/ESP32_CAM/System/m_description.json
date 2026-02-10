@@ -1,0 +1,46 @@
+{
+  "type": "esp-idf",
+  "toolTip": "ESP32-CAM AI-Thinker",
+  "description": "Camera development board based on ESP32-S module with OV2640 camera and MicroSD slot",
+  "Sizes": "4.0x2.7cm",
+  "ImageFile": "esp32_cam.png",
+  "IconFile": "esp32_cam_icon.png",
+  "Mounting": "Pin header",
+  "Table": [
+    {"Name": "VccMax", "Value": "5V (5V pin) / 3.3V (3V3 pin)"},
+    {"Name": "VccMin", "Value": "3.0V"},
+    {"Name": "IccMax", "Value": "310mA (with camera active)"},
+    {"Name": "WiFi", "Value": "802.11 b/g/n"},
+    {"Name": "Bluetooth", "Value": "BLE 4.2"},
+    {"Name": "Camera", "Value": "OV2640 2MP"},
+    {"Name": "PSRAM", "Value": "4MB"}
+  ],
+  "HardwareDescription": [
+    {"PinName": "GPIO33", "PinType": "LED", "PinDescription": "Onboard status LED (active low)"},
+    {"PinName": "GPIO4", "PinType": "LED", "PinDescription": "Flash LED (active low, shared with SD)"},
+    {"PinName": "GPIO0", "PinType": "Button", "PinDescription": "Boot button (shared with camera XCLK)"},
+    {"PinName": "CAM", "PinType": "Camera", "PinDescription": "OV2640 camera interface"},
+    {"PinName": "SD", "PinType": "SD", "PinDescription": "MicroSD card slot (HS2 interface)"},
+    {"PinName": "UART0", "PinType": "UART", "PinDescription": "Serial programming (GPIO1 TX, GPIO3 RX)"}
+  ],
+  "features": [
+    "ESP32-S module (WROVER with PSRAM)",
+    "Dual-core Xtensa LX6 @ 240MHz",
+    "520KB SRAM, 4MB Flash, 4MB PSRAM",
+    "WiFi 802.11 b/g/n",
+    "Bluetooth 4.2 BLE",
+    "OV2640 2MP camera",
+    "MicroSD card slot",
+    "Flash LED for illumination",
+    "No onboard USB-UART (requires external programmer)"
+  ],
+  "applications": [
+    "Video streaming",
+    "Image capture and processing",
+    "Face detection/recognition",
+    "Surveillance camera",
+    "QR code scanner",
+    "Time-lapse photography"
+  ],
+  "keyWord": ["esp32", "camera", "ov2640", "wifi", "iot", "esp32-cam", "ai-thinker"]
+}

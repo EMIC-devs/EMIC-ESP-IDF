@@ -1,0 +1,14 @@
+{
+  "name": "ESP32_CAM",
+  "version": "1.0.0",
+  "author": "EMIC Electronics",
+  "category": "Development_Board",
+  "mcu": "ESP32-S (WROVER + PSRAM)",
+  "compiler": "esp-idf",
+  "dependencies": [
+    "_api/Indicators/LEDs/led"
+  ],
+  "compatiblePCBs": [
+    "ESP32_CAM"
+  ]
+}
